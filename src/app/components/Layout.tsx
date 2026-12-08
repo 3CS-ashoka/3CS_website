@@ -250,8 +250,9 @@ export function Layout() {
               </p>
             </div>
           </div>
-          <div className="border-t border-[#1a5280] mt-12 pt-8 text-center text-gray-300 text-sm">
+          <div className="border-t border-[#1a5280] mt-12 pt-8 text-center text-gray-300 text-sm space-y-2">
             <p>&copy; 2026 Centre for Climate Change and Sustainability. All rights reserved.</p>
+            <p>The Centre is part of the International Foundation for Research and Education (IFRE), the sponsoring body of Ashoka University.</p>
           </div>
         </div>
       </footer>
